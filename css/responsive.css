@@ -1,0 +1,46 @@
+/* =========================================================
+   EduNova Academy — Responsive Rules
+   Breakpoints: 1024px (tablet) · 768px (small tablet) · 540px (mobile)
+   ========================================================= */
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:60px;}
+  .orbit-wrap{height:320px;order:-1;}
+  .why-grid{grid-template-columns:repeat(3,1fr);}
+  .course-grid{grid-template-columns:repeat(2,1fr);}
+  .intro-grid{grid-template-columns:1fr;}
+  .story-grid{grid-template-columns:1fr;}
+  .achieve-grid{grid-template-columns:repeat(2,1fr);}
+  .gallery-grid{grid-template-columns:repeat(3,1fr);}
+  .contact-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+
+@media (max-width:768px){
+  section{padding:64px 0;}
+  .nav-links{display:none;}
+  .nav-cta .btn-outline{display:none;}
+  .hamburger{display:flex;}
+  .why-grid{grid-template-columns:1fr 1fr;}
+  .course-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:24px;}
+  .cta-band{padding:50px 26px;border-radius:22px;}
+  .achieve-grid{grid-template-columns:1fr 1fr;}
+  .gallery-grid{grid-template-columns:1fr 1fr;}
+  .form-row{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;gap:34px;}
+  .mv-grid{grid-template-columns:1fr;}
+}
+
+@media (max-width:540px){
+  .container{width:90%;}
+  .why-grid{grid-template-columns:1fr;}
+  .gallery-grid{grid-template-columns:1fr 1fr;gap:14px;}
+  .hero-actions{flex-direction:column;align-items:flex-start;}
+  .hero-actions .btn{width:100%;justify-content:center;}
+  .achieve-grid{grid-template-columns:1fr;}
+  .footer-bottom{flex-direction:column;text-align:center;}
+  .page-hero{padding:64px 0 50px;}
+  .form-card{padding:26px;}
+  .contact-info-card{padding:30px 24px;}
+}

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>EduNova Academy | Best Learning Institute</title>
+<meta name="description" content="EduNova Academy offers professional courses in Web Development, AI, Data Analytics and Programming.">
+<meta name="keywords" content="Education, Academy, Web Development, AI, Courses, Students">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav container">
+    <a href="index.html" class="logo"><span class="logo-mark">E</span>EduNova</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="courses.html">Courses</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-outline">Enroll Now</a>
+      <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+</header>
+
+<div class="mobile-overlay"></div>
+<div class="mobile-panel">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="courses.html">Courses</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="contact.html">Contact</a>
+  <a href="contact.html" class="btn btn-primary" style="margin-top:10px;justify-content:center;">Enroll Now</a>
+</div>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="breadcrumb">HOME / CONTACT</span>
+    <h1>Let's find your track</h1>
+    <p>Questions about a course, fees or batch timing? Send us a message or drop by campus.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container contact-grid">
+
+    <div class="contact-info-card reveal">
+      <h3>Get in Touch</h3>
+      <div class="info-row">
+        <div class="info-icon">📍</div>
+        <div><strong>Campus Address</strong><span>123 Knowledge Park, Anantapur, Andhra Pradesh, India</span></div>
+      </div>
+      <div class="info-row">
+        <div class="info-icon">✉️</div>
+        <div><strong>Email</strong><span>admissions@edunova.academy</span></div>
+      </div>
+      <div class="info-row">
+        <div class="info-icon">📞</div>
+        <div><strong>Phone</strong><span>+91 98765 43210</span></div>
+      </div>
+      <div class="info-row">
+        <div class="info-icon">🕒</div>
+        <div><strong>Office Hours</strong><span>Mon – Sat, 9:00 AM – 6:30 PM</span></div>
+      </div>
+      <div class="social-row">
+        <a href="#" aria-label="Facebook">📘</a>
+        <a href="#" aria-label="Instagram">📸</a>
+        <a href="#" aria-label="LinkedIn">💼</a>
+        <a href="#" aria-label="YouTube">▶️</a>
+      </div>
+      <div class="map-embed">
+        <iframe
+          src="https://maps.google.com/maps?q=Anantapur%2C%20Andhra%20Pradesh%2C%20India&t=&z=12&ie=UTF8&iwloc=&output=embed"
+          title="EduNova Academy campus location map"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+
+    <div class="form-card reveal">
+      <h3 style="margin-bottom:6px;">Registration Form</h3>
+      <p style="color:var(--text-soft);font-size:0.92rem;margin-bottom:26px;">Fill this in and our admissions team will call you within one business day.</p>
+
+      <div class="form-success" role="status"></div>
+
+      <form id="registrationForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your full name">
+            <span class="error-msg"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com">
+            <span class="error-msg"></span>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="10-digit number" inputmode="numeric">
+            <span class="error-msg"></span>
+          </div>
+          <div class="form-group">
+            <label for="course">Course of Interest</label>
+            <select id="course" name="course">
+              <option value="">Select a course</option>
+              <option value="web">Web Development</option>
+              <option value="data">Data Analytics</option>
+              <option value="ai">Artificial Intelligence</option>
+              <option value="cyber">Cyber Security</option>
+              <option value="python">Python Programming</option>
+            </select>
+            <span class="error-msg"></span>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Tell us a bit about your background and goals..."></textarea>
+          <span class="error-msg"></span>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Submit Registration</button>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark">E</span><strong style="color:#fff;font-family:var(--font-display);font-size:1.2rem;">EduNova</strong></div>
+        <p>Practical, project-first tech education for students who want to build real careers — not just collect certificates.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Facebook">📘</a>
+          <a href="#" aria-label="Instagram">📸</a>
+          <a href="#" aria-label="LinkedIn">💼</a>
+          <a href="#" aria-label="YouTube">▶️</a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Courses</h4>
+        <ul>
+          <li><a href="courses.html">Web Development</a></li>
+          <li><a href="courses.html">Data Analytics</a></li>
+          <li><a href="courses.html">Artificial Intelligence</a></li>
+          <li><a href="courses.html">Cyber Security</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>123 Knowledge Park, Anantapur, Andhra Pradesh, India</p>
+        <p style="margin-top:8px;">admissions@edunova.academy</p>
+        <p style="margin-top:8px;">+91 98765 43210</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 EduNova Academy. All rights reserved.</span>
+      <span>Designed for students who build.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" aria-label="Back to top">↑</button>
+<script src="js/script.js"></script>
+</body>
+</html>
