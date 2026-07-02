@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # EduNova Academy — Website
 
 A responsive 5-page marketing website for a fictional learning institute, built with plain HTML5, CSS3 and vanilla JavaScript (no frameworks, no build step).
@@ -53,3 +54,6 @@ npx serve .
 ## Deploying
 - **GitHub Pages:** push the folder to a repo and enable Pages on the `main` branch.
 - **Netlify:** drag-and-drop the `EduNova` folder onto Netlify, or connect the GitHub repo — no build command required.
+=======
+# edunova
+>>>>>>> c7a0bac158822731ae66e4fbbb3ac3aa3dac4f44
